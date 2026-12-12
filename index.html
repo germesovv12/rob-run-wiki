@@ -41,24 +41,34 @@ button,a{touch-action:manipulation}
 .detail{margin-top:16px}.source-note{font-size:12px;color:var(--muted);margin-top:16px}
 @media(max-width:760px){.nav{display:block}.brand-wrap{margin:6px 0 10px}.navlinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.navlinks button{min-width:0;padding:9px 5px;line-height:1.15;white-space:normal}.wrap{padding-left:12px;padding-right:12px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.weapon-thumb,.gear-thumb{height:108px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:390px){.cards,.gear-grid{grid-template-columns:1fr}.brand{font-size:17px}}
+
+/* v7.1: text wrapping only; navigation and touch behavior remain unchanged */
+@media(max-width:760px){
+  .hero h1,.section h2,.section h3,.section p,.hero p,
+  .brand,.brand-sub,.weapon-card strong,.weapon-card span,
+  .gear-card h3,.gear-card p,.guide h3,.guide p,
+  .tile h3,.tile .muted,.notice,.source,.source-note{
+    overflow-wrap:anywhere;
+  }
+}
 </style><link rel="preconnect" href="https://robrunwiki.net" crossorigin>
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/tag12k_m1.webp?v=e5d78fd6">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/apscalar_m1.webp?v=15ca1822">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/srreaper_m1.webp?v=a97bbcd7">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/lmg_m2.webp?v=fb078e70">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/ordr12_m1.webp?v=802d263f">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/jp7_m1.webp?v=8590b04c">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/pdw90_m1.webp?v=71693b3d">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/rc556_m1.webp?v=80f32a5e">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/starh_m1.webp?v=d9a086c2">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/kl545_m1.webp?v=d1015c8d">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/harris500_m1.webp?v=a43018b2">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/vulture50_m1.webp?v=d276cbbc">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/drm14_m1.webp?v=2aefd78d">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/mc10_m1.webp?v=b2149835">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/cb45_m1.webp?v=1820bde1">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/lbr44_m1.webp?v=d359aafb">
-<link rel="preload" as="image" href="https://robrunwiki.net/assets/items/dp9_m1.webp?v=06385267">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_tag-12k-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_ap-scalar-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_sr-reaper-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_lm-249-mk2.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_ordr-12-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_jp-7-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_pdw90-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_rc-5-56-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_star-h-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_kl-545-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_harris-500-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_vulture-50-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_drm-14-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_mc-10-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_cb45-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_lbr-44-mk1.webp">
+<link rel="preload" as="image" href="https://cdn.hypegeiger.com/g/rob-run/icons/weapon_dp-9-mk1.webp">
 </head>
 <body>
 
@@ -83,23 +93,23 @@ button,a{touch-action:manipulation}
 </main><footer class="footer"><div class="wrap">ROB RUN WIKI · Неофициальный фанатский проект · ROB RUN принадлежит Kefir. Названия и игровые материалы принадлежат правообладателям. Обновление: 11.12.2026.</div></footer>
 <script>
 const weapons=[
-{name:'DP-9',unlock2:'$25 000',unlock3:'$25 000',photo:'https://robrunwiki.net/assets/items/dp9_m1.webp?v=06385267',type:'Пистолет',image:'',damage:'18',unlock:'Бесплатно',buy:'$300'},
-{name:'LBR-44',unlock2:'$300 000',unlock3:'$300 000',photo:'https://robrunwiki.net/assets/items/lbr44_m1.webp?v=d359aafb',type:'Пистолет',image:'',damage:'34',unlock:'$100 000',buy:'$20 000'},
-{name:'Vulture 50',unlock2:'$1 000 000',unlock3:'$1 000 000',photo:'https://robrunwiki.net/assets/items/vulture50_m1.webp?v=d276cbbc',type:'Пистолет',image:'',damage:'36',unlock:'$400 000',buy:'$50 000'},
-{name:'Harris 500',unlock2:'$45 000',unlock3:'$105 000',photo:'https://robrunwiki.net/assets/items/harris500_m1.webp?v=a43018b2',type:'Дробовик',image:'',damage:'9 × 8 дробин',unlock:'$15 000',buy:'$3 500'},
-{name:'ORDR-12',unlock2:'$495 000',unlock3:'$1 135 000',photo:'https://robrunwiki.net/assets/items/ordr12_m1.webp?v=802d263f',type:'Дробовик',image:'',damage:'9 × 8 дробин',unlock:'$175 000',buy:'$28 000'},
-{name:'TAG-12K',unlock2:'$1 375 000',unlock3:'$2 975 000',photo:'https://robrunwiki.net/assets/items/tag12k_m1.webp?v=e5d78fd6',type:'Дробовик',image:'',damage:'9 × 8 дробин',unlock:'$575 000',buy:'$110 000'},
-{name:'MC-10',unlock2:'$45 000',unlock3:'$105 000',photo:'https://robrunwiki.net/assets/items/mc10_m1.webp?v=b2149835',type:'Пистолет-пулемёт',image:'',damage:'12',unlock:'$15 000',buy:'$3 500'},
-{name:'CB45',unlock2:'$60 000 + 25 лет',unlock3:'$120 000 + 35 лет',photo:'https://robrunwiki.net/assets/items/cb45_m1.webp?v=1820bde1',type:'Пистолет-пулемёт',image:'',damage:'14',unlock:'$30 000 + 15 лет заключения',buy:'$3 780'},
-{name:'JP-7',unlock2:'$495 000',unlock3:'$1 135 000',photo:'https://robrunwiki.net/assets/items/jp7_m1.webp?v=8590b04c',type:'Пистолет-пулемёт',image:'',damage:'15',unlock:'$175 000',buy:'$29 000'},
-{name:'PDW90',unlock2:'Не открывается через «Поставки»',unlock3:'Не открывается через «Поставки»',photo:'https://robrunwiki.net/assets/items/pdw90_m1.webp?v=71693b3d',type:'Пистолет-пулемёт',image:'',damage:'13',unlock:'Не открывается через дерево',buy:'Не продаётся'},
-{name:'AP Scalar',unlock2:'$1 375 000',unlock3:'$2 975 000',photo:'https://robrunwiki.net/assets/items/apscalar_m1.webp?v=15ca1822',type:'Пистолет-пулемёт',image:'',damage:'14',unlock:'$575 000',buy:'$115 000'},
-{name:'KL-545',unlock2:'$75 000',unlock3:'$175 000',photo:'https://robrunwiki.net/assets/items/kl545_m1.webp?v=d1015c8d',type:'Штурмовая винтовка',image:'',damage:'15',unlock:'$25 000',buy:'$6 000'},
-{name:'STAR-H',unlock2:'$325 000 + 190 лет',unlock3:'$725 000 + 200 лет',photo:'https://robrunwiki.net/assets/items/starh_m1.webp?v=d9a086c2',type:'Штурмовая винтовка',image:'',damage:'21',unlock:'$125 000 + 180 лет заключения',buy:'$27 500'},
-{name:'RC 5.56',unlock2:'$625 000',unlock3:'$1 425 000',photo:'https://robrunwiki.net/assets/items/rc556_m1.webp?v=80f32a5e',type:'Штурмовая винтовка',image:'',damage:'16',unlock:'$225 000',buy:'$32 000'},
-{name:'DRM-14',unlock2:'$825 000 + 975 лет',unlock3:'$1 625 000 + 1 000 лет',photo:'https://robrunwiki.net/assets/items/drm14_m1.webp?v=2aefd78d',type:'Штурмовая винтовка',image:'',damage:'34',unlock:'$425 000 + 950 лет заключения',buy:'$103 500'},
-{name:'SR Reaper',unlock2:'$1 425 000',unlock3:'$3 025 000',photo:'https://robrunwiki.net/assets/items/srreaper_m1.webp?v=a97bbcd7',type:'Штурмовая винтовка',image:'',damage:'17',unlock:'$625 000',buy:'$120 000'},
-{name:'LM 249',unlock2:'Не продаётся',unlock3:'Не продаётся',photo:'https://robrunwiki.net/assets/items/lmg_m2.webp?v=fb078e70',type:'Пулемёт',image:'',damage:'18',unlock:'Не открывается через дерево',buy:'Не продаётся'}
+{name:'DP-9',unlock2:'$25 000',unlock3:'$25 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_dp-9-mk1.webp',type:'Пистолет',image:'',damage:'18',unlock:'Бесплатно',buy:'$300'},
+{name:'LBR-44',unlock2:'$300 000',unlock3:'$300 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_lbr-44-mk1.webp',type:'Пистолет',image:'',damage:'34',unlock:'$100 000',buy:'$20 000'},
+{name:'Vulture 50',unlock2:'$1 000 000',unlock3:'$1 000 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_vulture-50-mk1.webp',type:'Пистолет',image:'',damage:'36',unlock:'$400 000',buy:'$50 000'},
+{name:'Harris 500',unlock2:'$45 000',unlock3:'$105 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_harris-500-mk1.webp',type:'Дробовик',image:'',damage:'9 × 8 дробин',unlock:'$15 000',buy:'$3 500'},
+{name:'ORDR-12',unlock2:'$495 000',unlock3:'$1 135 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_ordr-12-mk1.webp',type:'Дробовик',image:'',damage:'9 × 8 дробин',unlock:'$175 000',buy:'$28 000'},
+{name:'TAG-12K',unlock2:'$1 375 000',unlock3:'$2 975 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_tag-12k-mk1.webp',type:'Дробовик',image:'',damage:'9 × 8 дробин',unlock:'$575 000',buy:'$110 000'},
+{name:'MC-10',unlock2:'$45 000',unlock3:'$105 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_mc-10-mk1.webp',type:'Пистолет-пулемёт',image:'',damage:'12',unlock:'$15 000',buy:'$3 500'},
+{name:'CB45',unlock2:'$60 000 + 25 лет',unlock3:'$120 000 + 35 лет',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_cb45-mk1.webp',type:'Пистолет-пулемёт',image:'',damage:'14',unlock:'$30 000 + 15 лет заключения',buy:'$3 780'},
+{name:'JP-7',unlock2:'$495 000',unlock3:'$1 135 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_jp-7-mk1.webp',type:'Пистолет-пулемёт',image:'',damage:'15',unlock:'$175 000',buy:'$29 000'},
+{name:'PDW90',unlock2:'Не открывается через «Поставки»',unlock3:'Не открывается через «Поставки»',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_pdw90-mk1.webp',type:'Пистолет-пулемёт',image:'',damage:'13',unlock:'Не открывается через дерево',buy:'Не продаётся'},
+{name:'AP Scalar',unlock2:'$1 375 000',unlock3:'$2 975 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_ap-scalar-mk1.webp',type:'Пистолет-пулемёт',image:'',damage:'14',unlock:'$575 000',buy:'$115 000'},
+{name:'KL-545',unlock2:'$75 000',unlock3:'$175 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_kl-545-mk1.webp',type:'Штурмовая винтовка',image:'',damage:'15',unlock:'$25 000',buy:'$6 000'},
+{name:'STAR-H',unlock2:'$325 000 + 190 лет',unlock3:'$725 000 + 200 лет',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_star-h-mk1.webp',type:'Штурмовая винтовка',image:'',damage:'21',unlock:'$125 000 + 180 лет заключения',buy:'$27 500'},
+{name:'RC 5.56',unlock2:'$625 000',unlock3:'$1 425 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_rc-5-56-mk1.webp',type:'Штурмовая винтовка',image:'',damage:'16',unlock:'$225 000',buy:'$32 000'},
+{name:'DRM-14',unlock2:'$825 000 + 975 лет',unlock3:'$1 625 000 + 1 000 лет',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_drm-14-mk1.webp',type:'Штурмовая винтовка',image:'',damage:'34',unlock:'$425 000 + 950 лет заключения',buy:'$103 500'},
+{name:'SR Reaper',unlock2:'$1 425 000',unlock3:'$3 025 000',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_sr-reaper-mk1.webp',type:'Штурмовая винтовка',image:'',damage:'17',unlock:'$625 000',buy:'$120 000'},
+{name:'LM 249',unlock2:'Не продаётся',unlock3:'Не продаётся',photo:'https://cdn.hypegeiger.com/g/rob-run/icons/weapon_lm-249-mk2.webp',type:'Пулемёт',image:'',damage:'18',unlock:'Не открывается через дерево',buy:'Не продаётся'}
 ];
 
 const gearItems=[
